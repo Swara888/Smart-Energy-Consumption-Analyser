@@ -1,0 +1,17 @@
+# Python
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+.cache/
+
+# Data
+*.txt
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
